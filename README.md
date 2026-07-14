@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/172762152?v=4" width="130" style="border-radius: 50%; border: 3px solid transparent; background: linear-gradient(135deg, #00d4aa, #a855f7) border-box; -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0); mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);" />
+  <img src="https://avatars.githubusercontent.com/u/172762152?v=4" width="130" style="border-radius: 50%; border: 3px solid #a855f7;" />
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=800&color=00D4AA&center=true&vCenter=true&random=false&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+%E6%A2%81%E4%BD%91%E6%B3%BD;Full-Stack+Learner;Mobile+App+Developer;Open+Source+Explorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=800&color=00D4AA&center=true&vCenter=true&random=false&width=480&lines=Hi+%F0%9F%91%8B%2C+I'm+%E6%A2%81%E4%BD%91%E6%B3%BD;Full-Stack+Learner;Mobile+App+Developer;Open+Source+Explorer" alt="Typing SVG" />
 </h1>
 
 <div align="center">
@@ -15,7 +15,7 @@
 </div>
 
 <div align="center">
-  <i style="color: #8b949e;">Coding is an art, and every line of code is my brushstroke 🎨</i>
+  <i style="color: #8b949e;">Coding is an art, and every line of code is my brushstroke ✨</i>
 </div>
 
 <br />
@@ -26,9 +26,7 @@
 
 <!-- ==================== GEEK DASHBOARD ==================== -->
 <h2 align="center">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" />
-  &nbsp;GitHub Analytics&nbsp;
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" />
+  📊 &nbsp;GitHub Analytics&nbsp; 📊
 </h2>
 
 <div align="center">
@@ -39,7 +37,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yz66-11&theme=tokyonight&hide_border=true&background=0d1117&stroke=a855f7&ring=00d4aa&fire=a855f7&currStreakNum=00d4aa" />
+  <img src="https://streak-stats.demolab.com/?user=Yz66-11&theme=tokyonight&hide_border=true&background=0d1117&stroke=a855f7&ring=00d4aa&fire=a855f7&currStreakNum=00d4aa" />
 </div>
 
 <br />
@@ -56,9 +54,7 @@
 
 <!-- ==================== NEON TECH STACK ==================== -->
 <h2 align="center">
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26" height="26" />
-  &nbsp;⚡ Tech Stack&nbsp;
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26" height="26" />
+  ⚡ &nbsp;Tech Stack&nbsp; ⚡
 </h2>
 
 <br />
@@ -102,9 +98,7 @@
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 <h2 align="center">
-  <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="28" />
-  &nbsp;📌 Featured Projects&nbsp;
-  <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="28" />
+  📌 &nbsp;Featured Projects&nbsp; 📌
 </h2>
 
 <br />
@@ -114,7 +108,7 @@
     <td width="50%" align="center">
       <h3>
         <a href="https://github.com/Yz66-11/Route_Tool">
-          <img src="https://img.shields.io/badge/Route__Tool-日程管理-7F52FF?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/Route__Tool-%E6%97%A5%E7%A8%8B%E7%AE%A1%E7%90%86-7F52FF?style=for-the-badge" />
         </a>
       </h3>
       <p>
@@ -124,9 +118,9 @@
         <i>多功能日程管理工具 —— 待办管理 · 任务规划 · 密码保险箱 · 纪念日记录</i>
       </p>
       <p>
-        <img src="https://img.shields.io/github/stars/Yz66-11/Route_Tool?style=flat&label=★&color=00d4aa" />
+        <img src="https://img.shields.io/github/stars/Yz66-11/Route_Tool?style=flat-square&label=Stars&color=00d4aa" />
         &nbsp;
-        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/Route_Tool?style=flat&color=a855f7" />
+        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/Route_Tool?style=flat-square&color=a855f7&label=Size" />
       </p>
       <details>
         <summary><b>🔍 查看详情</b></summary>
@@ -142,7 +136,7 @@
     <td width="50%" align="center">
       <h3>
         <a href="https://github.com/Yz66-11/Campus_Programs">
-          <img src="https://img.shields.io/badge/Campus__Programs-校园编程-00d4aa?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/Campus__Programs-%E6%A0%A1%E5%9B%AD%E7%BC%96%E7%A8%8B-00d4aa?style=for-the-badge" />
         </a>
       </h3>
       <p>
@@ -152,12 +146,12 @@
         <i>🎓 南京航空航天大学 · 校园编程项目作品合集</i>
       </p>
       <p>
-        <img src="https://img.shields.io/github/stars/Yz66-11/Campus_Programs?style=flat&label=★&color=00d4aa" />
+        <img src="https://img.shields.io/github/stars/Yz66-11/Campus_Programs?style=flat-square&label=Stars&color=00d4aa" />
         &nbsp;
-        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/Campus_Programs?style=flat&color=a855f7" />
+        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/Campus_Programs?style=flat-square&color=a855f7&label=Size" />
         &nbsp;
         <a href="https://yz66-11.github.io/Campus_Programs/">
-          <img src="https://img.shields.io/badge/🌐_Live_Demo-0d1117?style=flat" />
+          <img src="https://img.shields.io/badge/Live%20Demo-0d1117?style=flat-square&logo=vercel" />
         </a>
       </p>
       <details>
@@ -176,7 +170,7 @@
     <td width="50%" align="center">
       <h3>
         <a href="https://github.com/Yz66-11/app_food_gallery">
-          <img src="https://img.shields.io/badge/app__food__gallery-美食图鉴-ED8B00?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/app__food__gallery-%E7%BE%8E%E9%A3%9F%E5%9B%BE%E9%89%B4-ED8B00?style=for-the-badge" />
         </a>
       </h3>
       <p>
@@ -186,15 +180,15 @@
         <i>🍽️ 美食图鉴 Web 应用 —— 发现美食、记录美味</i>
       </p>
       <p>
-        <img src="https://img.shields.io/github/stars/Yz66-11/app_food_gallery?style=flat&label=★&color=00d4aa" />
+        <img src="https://img.shields.io/github/stars/Yz66-11/app_food_gallery?style=flat-square&label=Stars&color=00d4aa" />
         &nbsp;
-        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/app_food_gallery?style=flat&color=a855f7" />
+        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/app_food_gallery?style=flat-square&color=a855f7&label=Size" />
       </p>
     </td>
     <td width="50%" align="center">
       <h3>
         <a href="https://github.com/Yz66-11/My_Web_APP">
-          <img src="https://img.shields.io/badge/My__Web__APP-美食画廊-E34F26?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/My__Web__APP-%E7%BE%8E%E9%A3%9F%E7%94%BB%E5%BB%8A-E34F26?style=for-the-badge" />
         </a>
       </h3>
       <p>
@@ -204,12 +198,12 @@
         <i>🎨 Food Gallery —— 前端展示 + 后端支撑，已部署至 Vercel</i>
       </p>
       <p>
-        <img src="https://img.shields.io/github/stars/Yz66-11/My_Web_APP?style=flat&label=★&color=00d4aa" />
+        <img src="https://img.shields.io/github/stars/Yz66-11/My_Web_APP?style=flat-square&label=Stars&color=00d4aa" />
         &nbsp;
-        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/My_Web_APP?style=flat&color=a855f7" />
+        <img src="https://img.shields.io/github/languages/code-size/Yz66-11/My_Web_APP?style=flat-square&color=a855f7&label=Size" />
         &nbsp;
         <a href="https://my-web-app-alpha-seven.vercel.app">
-          <img src="https://img.shields.io/badge/🌐_Live_Demo-0d1117?style=flat" />
+          <img src="https://img.shields.io/badge/Live%20Demo-0d1117?style=flat-square&logo=vercel" />
         </a>
       </p>
     </td>
@@ -224,20 +218,23 @@
 
 <!-- ==================== ACTIVITY ==================== -->
 <h2 align="center">
-  <img src="https://media.giphy.com/media/jSKBmKkvo2dPQQtsR1/giphy.gif" width="28" />
-  &nbsp;📈 Contribution Activity&nbsp;
-  <img src="https://media.giphy.com/media/jSKBmKkvo2dPQQtsR1/giphy.gif" width="28" />
+  📈 &nbsp;Contribution Activity&nbsp; 📈
 </h2>
 
 <br />
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/Yz66-11/Yz66-11/output/github-contribution-grid-snake-dark.svg" width="80%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yz66-11&theme=react-dark&bg_color=0d1117&hide_border=true&area=true&point=a855f7&line=00d4aa&area_color=7957d5&radius=8" width="98%" />
 
   <br /><br />
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yz66-11&theme=react-dark&bg_color=0d1117&hide_border=true&area=true&point=a855f7&line=00d4aa&area_color=a855f7&radius=8" width="95%" />
+  <!--
+  🐍 GitHub Contribution Snake Animation
+  To enable the snake, create a GitHub Action workflow in .github/workflows/snake.yml
+  Then uncomment the line below:
+  <img src="https://raw.githubusercontent.com/Yz66-11/Yz66-11/output/github-contribution-grid-snake-dark.svg" width="80%" />
+  -->
 
 </div>
 
